@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3c96795eba1d65dbb3787b6b",
+  "owner": "pbgkqv",
+  "repo": "page-3e3fdd90b11fe78e67ae541e",
+  "title": "Pharomachrus",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3e3fdd90b11fe78e67ae541e",
+      "a": "Pharomachrus",
+      "b": "稳定全球clash加速器",
+      "entity": "Pharomachrus",
+      "brand": "Pharomachrus",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a08932326adf0721a75f3313002665282cdea9f8a54f11880b3e39a20442c53d",
+      "content": {
+        "primary_entity": "Pharomachrus",
+        "keyword1": "Pharomachrus",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备挑选订阅客户端，桌面、移动与路由器都有对应选择。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选择与设备匹配的套餐，按客户端文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，分别覆盖 100GB、300GB 与 1000GB 月流量，支持 3 至 20 台设备同时在线。旗舰版搭载 IPLC 专线优化游戏延迟，团队版面向多设备协作与定制路由需求。",
+          "AI_FEATURES_INTRO": "从流量、设备数量到线路类型，三项特点对应不同订阅需求。",
+          "AI_FEATURES_TITLE": "套餐与配置特点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 月流量、3 台设备，适合单人或双设备日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版 300GB 月流量、5 台设备，含 IPLC 专线与流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版 1000GB 月流量、20 台设备，支持定制路由与专属节点。",
+          "AI_FEATURE_TITLE_1": "入门流量配置",
+          "AI_FEATURE_TITLE_2": "进阶专线配置",
+          "AI_FEATURE_TITLE_3": "多设备团队配置",
+          "AI_GUIDE_INTRO": "挑选服务、核对设备适配、按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "Pharomachrus 提供稳定全球 clash 加速器订阅，按设备数量与月流量划分基础版、旗舰版与团队版，用户可依据客户端类型与使用场景选择合适档位。",
+          "AI_HERO_SUBTITLE": "稳定全球加速器订阅方案",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "按年付享更优价格与权益",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版或团队版中选择一档。",
+          "AI_STEP_TEXT_2": "核对相同套餐可同时在线的设备数量，确认所用系统是否匹配对应客户端。",
+          "AI_STEP_TEXT_3": "参照所选客户端的文档导入订阅地址，保存后即可连接可用节点。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "Pharomachrus 加速器订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何判断自己需要哪档套餐？",
+          "AI_FAQ_ANSWER_1": "先统计常用设备数量，再看每月大致流量。两台手机加一台电脑且流量不高可选基础版；需要流媒体与游戏加速就选旗舰版；多设备共享或企业用途选团队版。",
+          "AI_FAQ_QUESTION_2": "年付相比月付能节省多少？",
+          "AI_FAQ_ANSWER_2": "基础版月付 ¥15、年付 ¥150，相当于两个月费用；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。长期使用选年付更省。",
+          "AI_FAQ_QUESTION_3": "套餐支持几台设备同时使用？",
+          "AI_FAQ_ANSWER_3": "基础版 3 台、旗舰版 5 台、团队版 20 台同时在线。统计时把手机、电脑和平板合计计算，超出数量需要升级套餐。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线有什么不同？",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线节点并对游戏加速做优化，在延迟稳定性上比普通线路更适合实时对战类应用，同时支持全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_5": "订阅信息导入后没有节点怎么办？",
+          "AI_FAQ_ANSWER_5": "先确认客户端与设备系统匹配，再核对订阅信息是否完整复制。若仍无节点，可尝试更新订阅或更换客户端版本，并参考对应客户端的文档说明。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "6qmu1d.cn",
+    "host": "6qmu1d.cn"
+  },
+  "file_hashes": {
+    "index.html": "d57b8d01de68fe3c88bb07f5bbb0ce3f4b38427cda0d9df9987c0f5e9fde4010",
+    "sitemap.xml": "e17c03e1ccc705cf983297d6df5b3ffd04515e4a16ce3ec7b57b33be07855176",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9f940f894b9cb1b92844f52b479b520a380fcb470709caf066b8c6db9a4d0bd2",
+    "robots.txt": "16193c1e010215672e8cbe6bc35de785b57175c0250d19551dc592937663481b",
+    "6e992c074496318682f9c7300b3cb274.txt": "f4a528fbfffacf0f308d42cccb460ffd7148649177509c25f0e93397af7a4db2"
+  },
+  "revision": "eaa547132bb2a8af9ec354053c06c91c953b4385baa318dd7a3fdb31a3ef3c41"
+}
